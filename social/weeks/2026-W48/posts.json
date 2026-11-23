@@ -1,0 +1,142 @@
+{
+ "week": "2026-W48",
+ "theme": "A time zone away: their morning happens while you sleep. Wake to a short note, and save the call for a good time.",
+ "posts": [
+  {
+   "day": "Mon",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "When your parents live a time zone away, their morning often happens while you sleep.\n\nYou wake up and wonder how it went. So you call at a bad hour or put it off.\n\nI built Kettle so you can wake up to a short note: their normal morning happened. Then call when it suits you both.",
+   "alt": "Provisional, three-panel strip. Sam asleep in bed at night. Caption: Night here. June in her sunny garden with a watering can. Caption: Morning there. Sam the next morning at the kitchen counter with coffee and a phone, smiling, a green kettle on the stove: Her normal morning happened. I'll call tonight, her time.",
+   "note": "Reader need: the worry of a parent's morning happening while you sleep. Angle: wake up to a short note, then call at a good time. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: 'their normal morning happened' is how the note reads in plain words, not a quote of the product's exact text."
+  },
+  {
+   "day": "Tue",
+   "channel": "pinterest",
+   "title": "Staying close to parents in another time zone: three easy ideas",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com",
+   "text": "Three easy ideas when your parents live in another time zone.\n\n1. Find one call time that works for both of you, and keep it.\n2. Send a short note or a photo they can read in their own morning.\n3. Let the call be about news, not a list of questions.\n\nFor checking in, not checking up.",
+   "alt": "Provisional, vertical three-panel strip. Sam at a desk in the evening on the phone: Sundays work? Your breakfast, my dinner. Caption: Find one time that works for both of you. June at her kitchen table in the morning, smiling at her phone, green kettle behind. Caption: Send a note they can read in their morning. June in her garden with a basket of tomatoes, phone to her ear: The tomatoes finally came in. Let me tell you. Caption: Let the call be about news.",
+   "note": "Reader need: simple ways to stay close across a time difference. Image text is the captions and bubbles in alt. Destination is the home page; no listed guide fits. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: keyword phrasing (time zone, parents) is a guess, not search data."
+  },
+  {
+   "day": "Wed",
+   "channel": "tiktok",
+   "title": "Their morning happens while you sleep.",
+   "image": "",
+   "cta": true,
+   "text": "When your parents live a time zone away. Apply for the family beta at heykettle.com.",
+   "script": [
+    {
+     "t": "0:00-0:06",
+     "say": "When your parents live a time zone away, their morning often happens while you're asleep.",
+     "overlay": "Their morning. Your night.",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:06-0:13",
+     "say": "So you wake up and wonder how it went. Then you call at a bad hour, just to hear their voice.",
+     "overlay": "Calling at a bad hour",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:13-0:24",
+     "say": "I built Kettle for my own parents. It notices their normal day happened, using the phone they already own, and sends the family a short note twice a day.",
+     "overlay": "A short note, twice a day",
+     "broll": "Phone face down on a kitchen table, kettle on the stove"
+    },
+    {
+     "t": "0:24-0:30",
+     "say": "So you can save the call for a time that's good for both of you.",
+     "overlay": "Call when it suits you both",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:30-0:35",
+     "say": "Apply for the family beta at heykettle.com.",
+     "overlay": "heykettle.com",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover, split scene. Left: Sam asleep under a dark night window. Right: June in her bright morning kitchen pouring from a green kettle. Caption: Their morning happens while you sleep.",
+   "note": "Viewer need: the time-difference worry, told plainly. About 35 seconds at an easy pace. Beta CTA 1 of 2. Script ready for recording, not a finished video; footage privacy checks pending until shot. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: no app footage used."
+  },
+  {
+   "day": "Thu",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "When your parent's morning isn't as usual, Kettle asks them first:\n\n\"Hi. Hema asked Kettle to check in with you when your morning is not as usual. Is everything okay? Reply with a 👍 when you can.\"\n\nOnly if there's no answer does anyone else hear a thing.",
+   "alt": "Provisional, three-panel strip. June kneeling in her garden planting bulbs. Caption: A slow start in the garden. June glancing at her phone with a small amused smile, thumb raised. Caption: Kettle asks her first. Sam asleep in bed at night, phone face down. Caption: Sam sleeps on.",
+   "note": "Reader need: fear that a quiet morning means a scary call. Angle: the parent is asked first, quoted exactly from brief rule 9. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Ask quoted verbatim. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: the strip's garden scene is fiction about the cartoon cast; Kettle itself never knows what June was doing, and the post does not claim it does."
+  },
+  {
+   "day": "Fri",
+   "channel": "pinterest",
+   "title": "A free normal-day sheet for families who live far apart",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com/resources/",
+   "text": "A free one-page normal-day sheet for families who live far apart.\n\nFill it in together on your next call, in your parents' own words. Then you both know what a normal day looks like, whatever the time zone.\n\nFree at heykettle.com/resources/",
+   "alt": "Provisional, vertical three-panel strip. Sam at a kitchen counter on the phone with a blank sheet of paper: What does a normal day look like for you? June at her kitchen table on the phone, a library book beside her: Garden first. Then the library. Tea at four. Sam writing on the sheet, phone on speaker. Caption: Free normal-day sheet at heykettle.com/resources",
+   "note": "Reader need: a concrete, kind thing to do on the next call. Guide pin, destination is the resources page listed in the brief (exact sheet URL not listed, so the index page). No beta CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Uncertainty: I have not opened the sheet; the copy only says to fill it in together, not what fields it has."
+  },
+  {
+   "day": "Sat",
+   "channel": "tiktok",
+   "title": "Three fields. Nothing else.",
+   "image": "",
+   "cta": false,
+   "text": "Who, which routine, when. That's all Kettle keeps. For checking in, not checking up.",
+   "script": [
+    {
+     "t": "0:00-0:05",
+     "say": "Here is everything Kettle keeps about a parent.",
+     "overlay": "Everything Kettle keeps",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:05-0:11",
+     "say": "Who. Which routine. When. That's it.",
+     "overlay": "Who. Which routine. When.",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:11-0:20",
+     "say": "Not what they typed. Not who they called. Not where they went. What isn't collected can't leak.",
+     "overlay": "Nothing else",
+     "broll": "Phone face down on a kitchen table, kettle on the stove"
+    },
+    {
+     "t": "0:20-0:27",
+     "say": "I didn't want to watch my parents. I wanted to know their morning happened.",
+     "overlay": "Know the morning happened",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:27-0:31",
+     "say": "For checking in, not checking up.",
+     "overlay": "For checking in, not checking up.",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover. June watering plants in her morning garden, her phone face down on a wooden bench. Caption: Three fields. Who, which routine, when. Nothing else.",
+   "note": "Viewer need: the privacy worry about any check-in tool. About 31 seconds. No CTA, quiet takeaway. Script ready for recording, not a finished video; footage checks pending until shot. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Turn line adapted from the brief's TikTok beat. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: no app footage used."
+  },
+  {
+   "day": "Sun",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": true,
+   "text": "Sunday calls with parents far away can turn into a quick list. How are you, how's work, okay, talk soon.\n\nKettle sends a short note twice a day about their normal day. So the Sunday call can be about something else.\n\nApply for the family beta at heykettle.com.",
+   "alt": "Provisional, three-panel strip. Sam on a couch on the phone: No list today. What's new with you? June at her kitchen table with a library book, delighted: I finished the mystery. You'll never guess who did it. Sam laughing on the couch. Caption: The call was about the book.",
+   "note": "Reader need: the tactical call (from the brief). Angle: the note covers the routine part, so the call can be about life. Beta CTA 2 of 2. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief. Imagery PENDING: not drawn, Gemini prepay credits depleted (HTTP 402 RESOURCE_EXHAUSTED on every model); panels.json is ready, rerun make_strip.py once topped up. 'Real family absent from image' and drawing checks pending. Assumption: none beyond the brief."
+  }
+ ]
+}
