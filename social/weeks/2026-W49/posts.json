@@ -1,0 +1,136 @@
+{
+ "week": "2026-W49",
+ "theme": "What Kettle doesn't know: built to pass a parent's privacy questions. Not what they typed, not who they called, not where they went. Their say comes first.",
+ "posts": [
+  {
+   "day": "Mon",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "My dad questions every permission an app asks for.\n\nSo when I built Kettle for my own parents, it had to pass his questions.\n\nIt keeps three things: who, which routine, when. Nothing else.",
+   "alt": "Provisional, three-panel strip. Walt at his workbench holding his phone, eyebrow raised: Before I say yes. What does it keep? Dana at her desk on the phone, counting on three fingers: Who, which routine, when. That's all. Walt back at his bicycle wheel, phone in his shirt pocket, a green kettle on the shelf: Not who I call? Good. Then yes.",
+   "note": "Reader need: wanting to stay close without asking a parent to give up privacy. Angle: the founder's own dad was the test. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: 'my dad questions every permission' comes from the brief's self-check line about the founder's father; his profession is left out to keep family details private."
+  },
+  {
+   "day": "Tue",
+   "channel": "pinterest",
+   "title": "Three questions to ask before any app checks in on your parents",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com",
+   "text": "Three questions to ask before any app checks in on your parents.\n\n1. What does it keep, and what does it never touch?\n2. Who gets to see it?\n3. Did your parents get a say?\n\nDecide together. For checking in, not checking up.",
+   "alt": "Provisional, vertical three-panel strip. Dana on a video call at her desk. Caption: Ask what it keeps, and what it never does. Walt at his kitchen table, thinking, phone face down, green kettle on the stove. Caption: Ask who gets to see it. Dana and Walt side by side at the table, smiling. Caption: Then decide together.",
+   "note": "Reader need: a simple checklist before choosing any check-in tool. A general guide, not a claim about other products. Image text is the three captions in alt. Destination is the home page; no listed guide fits. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: keyword phrasing is a guess, not search data."
+  },
+  {
+   "day": "Wed",
+   "channel": "tiktok",
+   "title": "Built for parents who ask good questions.",
+   "image": "",
+   "cta": true,
+   "text": "Built for parents who ask good questions. Apply for the family beta at heykettle.com.",
+   "script": [
+    {
+     "t": "0:00-0:06",
+     "say": "My dad questions every permission an app asks for.",
+     "overlay": "Every permission",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:06-0:13",
+     "say": "So when I built something for my own parents, he was the person it had to get past.",
+     "overlay": "Built for my own parents",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:13-0:26",
+     "say": "Kettle keeps three things: who, which routine, when. It doesn't read messages. It doesn't know where they are. It doesn't listen.",
+     "overlay": "Who. Which routine. When.",
+     "broll": "Phone face down on a kitchen table, kettle on the stove"
+    },
+    {
+     "t": "0:26-0:32",
+     "say": "It just tells the family a normal day happened.",
+     "overlay": "A normal day happened",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:32-0:36",
+     "say": "Apply for the family beta at heykettle.com.",
+     "overlay": "heykettle.com",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover. Walt at his workbench holding his phone, one eyebrow raised in a friendly question, a green kettle on the shelf. Caption: Built for parents who ask good questions.",
+   "note": "Viewer need: a tool their parent would actually agree to. About 36 seconds at an easy pace. Beta CTA 1 of 2. Script ready for recording, not a finished video; footage privacy checks pending until shot. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: no app footage used."
+  },
+  {
+   "day": "Thu",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "The first thing people ask about Kettle is what it sees.\n\nLess than you'd think. Not what your parents typed. Not who they called. Not where they went.\n\nWhat isn't collected can't leak.",
+   "alt": "Provisional, three-panel strip. Walt at a diner counter with a newspaper and coffee. Caption: Not who he called. Walt riding his bicycle on a bright morning. Caption: Not where he went. Dana at her desk with coffee, smiling at her phone, a green kettle nearby. Caption: Just that his normal morning happened.",
+   "note": "Reader need: the discomfort of watching a parent. Angle: what is never collected. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: 'the first thing people ask' is a soft framing, not a claim about counted conversations; cut it to 'People ask what Kettle sees' if it reads as invented."
+  },
+  {
+   "day": "Fri",
+   "channel": "pinterest",
+   "title": "How to talk with your parents about checking in",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com",
+   "text": "How to talk with your parents about checking in from far away.\n\n1. Start with why: you want to know their day happened, not watch it.\n2. Let them ask every question.\n3. Agree together on what gets shared.\n\nTheir say comes first.",
+   "alt": "Provisional, vertical three-panel strip. Dana and Walt talking on a porch step with mugs. Caption: Start with why: you want to know their day happened. Walt holding up a finger to ask a question while Dana listens, green kettle on the stove. Caption: Let them ask every question. Walt and Dana smiling over a chess set. Caption: Agree together on what gets shared.",
+   "note": "Reader need: how to raise the subject without it feeling like checking up. Image text is the three captions in alt. Destination is the home page. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: keyword phrasing is a guess, not search data."
+  },
+  {
+   "day": "Sat",
+   "channel": "tiktok",
+   "title": "Checking in, not checking up.",
+   "image": "",
+   "cta": false,
+   "text": "Checking in, not checking up. The difference is what you don't ask.",
+   "script": [
+    {
+     "t": "0:00-0:06",
+     "say": "There's a difference between checking in and checking up.",
+     "overlay": "In, not up",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:06-0:14",
+     "say": "Checking up is asking where they went and who they saw. Nobody likes that, at any age.",
+     "overlay": "Where did you go? Who called?",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:14-0:24",
+     "say": "Checking in is just wanting to know a normal day happened. That's all I wanted for my own parents.",
+     "overlay": "A normal day happened",
+     "broll": "Kettle on the stove, morning light"
+    },
+    {
+     "t": "0:24-0:30",
+     "say": "So that's all Kettle knows. The rest is theirs to tell you.",
+     "overlay": "The rest is theirs to tell",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover. Walt at his kitchen table in the morning winding his wristwatch, a green kettle steaming gently behind him. Caption: Checking in, not checking up.",
+   "note": "Viewer need: wanting closeness without prying. About 30 seconds. No CTA; quiet takeaway ending. Script ready for recording, not a finished video; footage privacy checks pending until shot. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: 'That's all I wanted for my own parents' restates the brief's origin; Hema should cut it if it doesn't sound like him."
+  },
+  {
+   "day": "Sun",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": true,
+   "text": "If your parent's morning isn't as usual, Kettle asks them first, quietly.\n\nOnly if they don't answer does anyone else hear a thing.\n\nTheir say comes first. Apply for the family beta at heykettle.com.",
+   "alt": "Provisional, three-panel strip. Walt in his garage holding his phone, eyebrows raised. Caption: A morning that isn't as usual. Walt smiling and giving a thumbs up toward his phone, a green kettle on the shelf. Caption: Kettle asks him first. Dana walking down a city street, phone in her bag, unhurried. Caption: Only if he doesn't answer does anyone else hear.",
+   "note": "Reader need: respect for the parent's say. Angle: the parent is asked first. Beta CTA 2 of 2. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fourth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are topped up. 'Real family absent from image' and drawing checks pending. Assumption: the strip shows a thumbs up rather than quoting the ask; if quoted, use the brief's exact wording."
+  }
+ ]
+}

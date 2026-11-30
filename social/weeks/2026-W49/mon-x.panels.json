@@ -1,0 +1,34 @@
+{
+ "panels": [
+  {
+   "scene": "Walt at his workbench in the garage, flannel shirt, thick-framed glasses, holding his iPhone at arm's length, one eyebrow raised, curious not cross. Tools on a pegboard. Top third plain wall.",
+   "dialogue": [
+    [
+     "WALT",
+     "Before I say yes. What does it keep?"
+    ]
+   ],
+   "caption": ""
+  },
+  {
+   "scene": "Dana in her home office, denim shirt, curly hair tied back, phone to her ear, calm and patient, counting on three fingers. Top third plain wall.",
+   "dialogue": [
+    [
+     "DANA",
+     "Who, which routine, when. That's all."
+    ]
+   ],
+   "caption": ""
+  },
+  {
+   "scene": "Walt back at the workbench, turning a bicycle wheel, phone in his shirt pocket, small satisfied nod. The small green kettle on a shelf behind him. Top third plain wall.",
+   "dialogue": [
+    [
+     "WALT",
+     "Not who I call? Good. Then yes."
+    ]
+   ],
+   "caption": ""
+  }
+ ]
+}
