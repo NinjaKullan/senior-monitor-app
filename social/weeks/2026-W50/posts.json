@@ -1,0 +1,136 @@
+{
+ "week": "2026-W50",
+ "theme": "Nothing new to unwrap: in gift season, Kettle adds no gadget for parents to wear, charge or learn. It uses the phone they already own.",
+ "posts": [
+  {
+   "day": "Mon",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "Gift season brings a lot of gadget ideas for parents. Something new to wear, charge or learn.\n\nKettle is the opposite. It uses the phone they already own, and sends you a short note twice a day that their normal day happened.",
+   "alt": "Provisional, three-panel strip. Sam at his desk beside wrapped gifts, phone in hand: Another gadget for Mom? Something else to charge. June at her kitchen table with a crossword, phone face down, green kettle on the stove: My phone already does plenty, thank you. Sam leaning back, smiling at his phone. Caption: Nothing new to wear, charge or learn.",
+   "note": "Reader need: wanting to help a parent far away without handing them one more device. Angle: December gift season, Kettle adds nothing. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: 'a lot of gadget ideas' is a general observation about the season, not a counted claim; June's line is a cartoon character's, not a real quote."
+  },
+  {
+   "day": "Tue",
+   "channel": "pinterest",
+   "title": "Three easy gifts for parents who live far away",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com",
+   "text": "Three easy gifts for parents who live far away, with nothing to charge.\n\n1. Send a printed photo in the post.\n2. Call at a time they pick, every week.\n3. Plan the next visit together.\n\nKettle works the same way: nothing new for your parents, just the phone they already own.",
+   "alt": "Provisional, vertical three-panel strip. June at her front door with an opened envelope and a printed photo. Caption: Send a printed photo in the post. Sam on a phone call at his kitchen counter. Caption: Call at a time they pick, every week. June in her garden with a watering can, phone in her pocket, green kettle on a table. Caption: Plan the next visit together.",
+   "note": "Reader need: a simple, warm gift idea that isn't another device. Image text is the three captions in alt. Visual: vertical 2:3, paper background, strong ink contrast. Destination is the home page; no listed guide fits. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: title keywords are a guess, not search data."
+  },
+  {
+   "day": "Wed",
+   "channel": "tiktok",
+   "title": "Nothing new to wear, charge or learn.",
+   "image": "",
+   "cta": true,
+   "text": "Nothing new to unwrap, wear or charge. Apply for the family beta at heykettle.com.",
+   "script": [
+    {
+     "t": "0:00-0:06",
+     "say": "This time of year, there are a lot of gift ideas for parents. A lot of them need a charger.",
+     "overlay": "Gift ideas for parents",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:06-0:13",
+     "say": "I built Kettle for my own parents. There's nothing new to wear, nothing to charge, nothing to learn.",
+     "overlay": "Nothing to wear, charge or learn",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:13-0:24",
+     "say": "It uses the phone they already own. It notices whether their normal day happened, and sends the family a short note twice a day.",
+     "overlay": "The phone they already own",
+     "broll": "Phone face down on a kitchen table, kettle on the stove"
+    },
+    {
+     "t": "0:24-0:30",
+     "say": "If a morning isn't as usual, it asks them first.",
+     "overlay": "It asks them first",
+     "broll": "Hema face to camera"
+    },
+    {
+     "t": "0:30-0:35",
+     "say": "Apply for the family beta at heykettle.com.",
+     "overlay": "heykettle.com",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover. June at her kitchen table with a library book and a cup, her phone face down, a green kettle on the stove. Caption: Nothing new to wear, charge or learn.",
+   "note": "Viewer need: helping a parent far away without adding a device to their life. About 35 seconds at an easy pace. Beta CTA 1 of 2. Script ready for recording, not a finished video; footage privacy checks pending until shot. No app footage. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: Hema is comfortable saying 'a lot of them need a charger' as opinion, not a claim about any product."
+  },
+  {
+   "day": "Thu",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": false,
+   "text": "The phone your parents already own is the one they already know.\n\nThat's why Kettle uses it. Nothing to install in their home. Nothing to wear. Nothing to charge.\n\nFor checking in, not checking up.",
+   "alt": "Provisional, three-panel strip. June in her garden, phone in her cardigan pocket. Caption: The phone she already owns. Her kitchen table, phone face down beside a crossword, green kettle on the stove. Caption: Nothing to install in her home. Sam on a train, smiling at his phone. Caption: For checking in, not checking up.",
+   "note": "Reader need: not wanting to change how a parent lives in order to feel closer. Angle: the phone they already know. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: 'the one they already know' is a plain observation, not a claim about any parent's skills."
+  },
+  {
+   "day": "Fri",
+   "channel": "pinterest",
+   "title": "Three questions before you give your parents a gadget",
+   "image": "",
+   "cta": false,
+   "destination": "https://heykettle.com",
+   "text": "Three questions to ask before you give your parents a gadget.\n\n1. Does it need charging, and who will do it?\n2. Does it fit how they already live?\n3. Did they ask for it? Ask them first.\n\nKettle was built around these: it uses the phone your parents already own.",
+   "alt": "Provisional, vertical three-panel strip. Sam in a shop holding a plain box, thinking. Caption: Does it need charging, and who will do it? June at her kitchen table with a crossword, green kettle on the stove. Caption: Does it fit how they already live? Sam on a phone call, listening. Caption: Did they ask for it? Ask them first.",
+   "note": "Reader need: a quick, respectful checklist before buying a parent a device. A general guide, not a claim about other products. Image text is the three captions in alt. Destination is the home page. No CTA. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: 'built around these' is read as design intent from the brief's facts (nothing to charge, phone they own, asks parents first); cut that last line if it reads as a founder memory."
+  },
+  {
+   "day": "Sat",
+   "channel": "tiktok",
+   "title": "Not every gift needs to be a thing.",
+   "image": "",
+   "cta": false,
+   "text": "Not every gift needs to be a thing. For checking in, not checking up.",
+   "script": [
+    {
+     "t": "0:00-0:05",
+     "say": "Not every gift for your parents needs to be a thing.",
+     "overlay": "Not every gift is a thing",
+     "broll": "Hema face to camera, kitchen"
+    },
+    {
+     "t": "0:05-0:13",
+     "say": "It can be a call at a time that suits them. Or a visit you plan together.",
+     "overlay": "A call. A visit.",
+     "broll": "Kettle on the stove, morning light"
+    },
+    {
+     "t": "0:13-0:26",
+     "say": "That's how I think about Kettle. It adds nothing to their home. It uses the phone they already own, and keeps three things: who, which routine, when.",
+     "overlay": "Who. Which routine. When.",
+     "broll": "Phone face down on a kitchen table"
+    },
+    {
+     "t": "0:26-0:31",
+     "say": "For checking in, not checking up.",
+     "overlay": "Checking in, not checking up",
+     "broll": "Hema face to camera"
+    }
+   ],
+   "alt": "Provisional cover. June in her garden with gloves and a watering can, phone in her cardigan pocket, a green kettle on a garden table. Caption: Not every gift needs to be a thing.",
+   "note": "Viewer need: a gentler idea of what to give a parent far away. About 31 seconds at an easy pace. No CTA; quiet takeaway. Script ready for recording, not a finished video; footage privacy checks pending until shot. No app footage. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: none beyond the brief."
+  },
+  {
+   "day": "Sun",
+   "channel": "x",
+   "title": "",
+   "image": "",
+   "cta": true,
+   "text": "I set up every beta family myself, on one video call.\n\nAfter that, nothing new for your parents. No device in their home, nothing to wear, nothing to charge. Just the phone they already own, and a short note to you twice a day.\n\nApply for the family beta at heykettle.com.",
+   "alt": "Provisional, three-panel strip. Sam at his kitchen counter, phone in hand. Caption: One video call to set up. June in her armchair with a library book, phone on the side table beside a green kettle. Caption: Then her own phone, as it always was. Sam on a train, smiling at his phone. Caption: A short note, twice a day.",
+   "note": "Reader need: wondering how much setup this asks of a parent. Angle: one call, then nothing new. Beta CTA 2 of 2. Self-check: no banned word; no verdict/score/count about a person; 'normal' not 'ordinary'; no em dash; no kinship/culture words; no medical/safety/emergency claim; no invented quote or number; first-person details only from the brief; CTA, if any, is the beta at heykettle.com; would the founder's father nod: yes, nothing about the parent is shared beyond a normal day. Imagery PENDING: not drawn. Gemini image generation returns HTTP 402 RESOURCE_EXHAUSTED on both models (fifth week running; the models endpoint still returns 200). panels.json is ready; rerun make_strip.py once credits are restored. 'Real family absent from image' and drawing checks pending. Assumption: 'I set up every beta family myself' restates the brief's 'he sets up every beta family personally, on one video call'."
+  }
+ ]
+}

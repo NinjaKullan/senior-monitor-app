@@ -1,0 +1,29 @@
+{
+ "panels": [
+  {
+   "scene": "Sam at his desk far away, a few plain wrapped gift boxes with no writing beside him, phone in hand, eyebrows raised, thinking.",
+   "dialogue": [
+    [
+     "SAM",
+     "Another gadget for Mom? Something else to charge."
+    ]
+   ],
+   "caption": ""
+  },
+  {
+   "scene": "June at her kitchen table doing a crossword with a pen, reading glasses on her head, her iPhone face down on the table, the small green kettle on the stove behind her.",
+   "dialogue": [
+    [
+     "JUNE",
+     "My phone already does plenty, thank you."
+    ]
+   ],
+   "caption": ""
+  },
+  {
+   "scene": "Sam leaning back at his desk, relaxed and smiling, holding a plain phone with a blank lit screen, the gift boxes pushed aside.",
+   "dialogue": [],
+   "caption": "Nothing new to wear, charge or learn."
+  }
+ ]
+}
